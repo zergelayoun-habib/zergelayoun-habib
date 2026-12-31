@@ -1,0 +1,17 @@
+SALES INTELLIGENCE — HABIB ZARG AYOUNA
+
+1. Extraire entièrement le ZIP dans un dossier Windows (ne pas ouvrir le projet depuis le ZIP).
+2. Ouvrir SalesIntelligence.pbip avec Power BI Desktop. Si Windows ne connaît pas l’extension : Power BI Desktop > Fichier > Ouvrir > Parcourir.
+3. Cliquer sur Accueil > Actualiser si les données ne s’affichent pas. Les données sont intégrées à la requête M : aucun compte ni chemin de fichier à modifier.
+4. Facultatif : Affichage > Thèmes > Parcourir les thèmes > theme.json.
+5. Filtrer Année = 2026 : CA 102 389,20 € ; marge 42 668,20 € ; commandes 328 ; taux de marge 41,67 % (arrondi).
+6. Fichier > Enregistrer sous > choisir .pbix, si proposé. Envoyer le .pbix et/ou une capture d’écran pour le portfolio GitHub.
+
+Si le format PBIP/PBIR n’est pas reconnu, vérifier Fichier > Options et paramètres > Options > Fonctionnalités en préversion (si disponibles : Power BI Project et enhanced report format). Redémarrer.
+
+Le projet est construit à partir des formats documentés par Microsoft, mais n’a pas été exécuté dans Power BI Desktop : compatibilité et mise en page à vérifier. Les données sont simulées, et la réalisation du projet est assistée par IA.
+
+Documentation Microsoft :
+https://learn.microsoft.com/fr-fr/power-bi/developer/projects/projects-overview
+https://learn.microsoft.com/fr-fr/power-bi/developer/projects/projects-report
+https://learn.microsoft.com/fr-fr/power-bi/developer/projects/projects-dataset

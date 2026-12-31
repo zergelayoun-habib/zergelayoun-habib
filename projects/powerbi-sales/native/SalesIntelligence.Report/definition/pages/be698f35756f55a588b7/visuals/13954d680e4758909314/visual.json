@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "13954d680e4758909314",
+  "position": {
+    "x": 954,
+    "y": 190,
+    "width": 302,
+    "height": 114,
+    "z": 9000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "card",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Ventes"
+                    }
+                  },
+                  "Property": "Commandes"
+                }
+              },
+              "queryRef": "Ventes.Commandes",
+              "nativeQueryRef": "Commandes"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

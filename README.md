@@ -31,7 +31,7 @@ I am a second-year master's student in Digital Humanities at Université Polytec
 
 | Projet | Approche | Résultat ou livrable |
 | :--- | :--- | :--- |
-| **[Sales Intelligence — Power BI](projects/powerbi-sales/README.md)** | Business Intelligence · DAX · Power Query | Dashboard de démonstration interactif et kit Power BI |
+| **[Sales Intelligence — Power BI](projects/powerbi-sales/README.md)** | Business Intelligence · DAX · Power Query | Rapport Power BI Desktop natif · 2 pages · 9 mesures DAX |
 | **[Entropie–TOPSIS](projects/entropy-topsis/README.md)** | Décision multicritère · BI | Mémoire de recherche sur 23 établissements tunisiens |
 | **[IMDb Culture Analytics](projects/imdb-culture-analytics/README.md)** | Statistiques · JASP | Analyse de 500 films et des limites des notes |
 | **[Football Analytics](projects/football-analytics/README.md)** | Statistiques · Corrélations | Étude des facteurs de performance offensive |
@@ -42,11 +42,13 @@ I am a second-year master's student in Digital Humanities at Université Polytec
 | **[La Chambre 12](projects/chambre-12/README.md)** | UX narrative · Unity 6 | Prototype Windows de sensibilisation à la solitude |
 | **[Design éditorial](projects/design-editorial/README.md)** | InDesign · Communication visuelle | Maquettes FLUXUS et RockMag |
 
-### Aperçu du projet Business Intelligence
+### Sales Intelligence · Power BI Desktop
 
-[![Aperçu du dashboard de ventes sur données simulées](projects/powerbi-sales/preview.png)](projects/powerbi-sales/README.md)
+**175 252,75 € de CA HT · 73 132,75 € de marge brute · 596 commandes** (données simulées, 2025–2026).
 
-*Démonstration analytique avec données fictives ; aperçu calculé en Python et kit de reproduction Power BI Desktop.*
+Rapport interactif natif ouvert dans Power BI Desktop sous Windows : deux pages, modèle relationnel, transformations Power Query et neuf mesures DAX. Projet de démonstration réalisé avec assistance IA.
+
+[Découvrir le projet / Explore the project](projects/powerbi-sales/README.md) · [Télécharger le projet Power BI (.zip)](projects/powerbi-sales/SalesIntelligence_PowerBI.zip)
 
 ## Recherche et centres d'intérêt · Research interests
 
