@@ -1,0 +1,14 @@
+// Créer la table Calendrier, puis les mesures une à une dans Power BI Desktop.
+// Importer ventes.csv comme table Ventes. Date doit être de type Date.
+// Relation : Calendrier[Date] (1) -> Ventes[Date] (*), active, direction simple.
+Calendrier = ADDCOLUMNS(CALENDAR(DATE(2025,1,1), DATE(2026,12,31)), "Année", YEAR([Date]), "Mois", FORMAT([Date],"mmm","fr-FR"), "NumeroMois", MONTH([Date]), "AnnéeMois", FORMAT([Date],"yyyy-MM"))
+
+CA HT = SUM(Ventes[CA])
+Coût des ventes = SUM(Ventes[Cout])
+Marge brute = [CA HT] - [Coût des ventes]
+Taux de marge = DIVIDE([Marge brute], [CA HT])
+Commandes = DISTINCTCOUNT(Ventes[Commande])
+Unités vendues = SUM(Ventes[Quantite])
+Panier moyen = DIVIDE([CA HT], [Commandes])
+CA N-1 = CALCULATE([CA HT], SAMEPERIODLASTYEAR(Calendrier[Date]))
+Variation CA % = DIVIDE([CA HT] - [CA N-1], [CA N-1])

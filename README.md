@@ -31,6 +31,7 @@ I am a second-year master's student in Digital Humanities at Université Polytec
 
 | Projet | Approche | Résultat ou livrable |
 | :--- | :--- | :--- |
+| **[Sales Intelligence — Power BI](projects/powerbi-sales/README.md)** | Business Intelligence · DAX · Power Query | Dashboard de démonstration interactif et kit Power BI |
 | **[Entropie–TOPSIS](projects/entropy-topsis/README.md)** | Décision multicritère · BI | Mémoire de recherche sur 23 établissements tunisiens |
 | **[IMDb Culture Analytics](projects/imdb-culture-analytics/README.md)** | Statistiques · JASP | Analyse de 500 films et des limites des notes |
 | **[Football Analytics](projects/football-analytics/README.md)** | Statistiques · Corrélations | Étude des facteurs de performance offensive |
@@ -40,6 +41,12 @@ I am a second-year master's student in Digital Humanities at Université Polytec
 | **[VOID — Depuis le quai](projects/void/README.md)** | Creative coding · Interaction | Geste transformé en affiche et lettre |
 | **[La Chambre 12](projects/chambre-12/README.md)** | UX narrative · Unity 6 | Prototype Windows de sensibilisation à la solitude |
 | **[Design éditorial](projects/design-editorial/README.md)** | InDesign · Communication visuelle | Maquettes FLUXUS et RockMag |
+
+### Aperçu du projet Business Intelligence
+
+[![Aperçu du dashboard de ventes sur données simulées](projects/powerbi-sales/preview.png)](projects/powerbi-sales/README.md)
+
+*Démonstration analytique avec données fictives ; aperçu calculé en Python et kit de reproduction Power BI Desktop.*
 
 ## Recherche et centres d'intérêt · Research interests
 
